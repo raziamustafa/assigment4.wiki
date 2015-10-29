@@ -4,15 +4,15 @@ _**## Name   Razia Mustafa**_
 _**## Roll No 43**_
 _**## Assignment Database**_
  
-Difination of DDL and DML.
+## Difination of DDL and DML.
 
-DDL:
+## DDL:
     DDL stand for data definition language.The part of sql that is used to manipulate data in tables is known
 as data manipulating Language .
-DML:
+## DML:
     DML stand for data defination and modification sql is used for data definition and modification purpose.
 
-Difference between DDL and DML.
+## Difference between DDL and DML.
 
 DDL statement are used to define database structure of schema "some example"
     
@@ -23,7 +23,7 @@ DDL statement are used to define database structure of schema "some example"
    5: Cmment :Add comment to the data dictionary.
    6: Rename :Rename an object.
 
-DML:
+## DML:
 
    This statement are used to change or alter data with the database or schema."for example"
 
