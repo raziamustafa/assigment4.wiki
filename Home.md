@@ -14,7 +14,7 @@ as data manipulating Language .
 
 ## Difference between DDL and DML.
 
-DDL statement are used to define database structure of schema "some example"
+## DDL statement are used to define database structure of schema "some example"
     
    1: Creat:To creat object in the database.
    2: Alter:Alter the structure of database.
